@@ -1,0 +1,1 @@
+Info about authentication and authorization methods used by this app.
